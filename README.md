@@ -1,37 +1,45 @@
-# 🚀 MobileCare – Internship Task 2
+# 📱 Mobile Service Shop Website
 
-## 📌 Project Overview
-
-This project is a continuation of Task 1, where a responsive website was created.
-In Task 2, the same project is rebuilt using a **templating engine** and a **build system** to follow modern web development practices.
+A modern and responsive **Mobile Service Shop website** built using **Nunjucks templating engine** and **Vite**. This project provides a clean UI for showcasing mobile repair services, client feedback, and contact details.
 
 ---
 
-## 🎯 Objective
+## 🚀 Features
 
-* Recreate Task 1 website using:
+* 📱 Mobile service-based UI (Screen, Battery, Accessories)
+* 🎨 Clean and responsive design
+* ⚡ Fast development using Vite
+* 🧩 Templating with Nunjucks (reusable components)
+* 📄 Multiple pages:
 
-  * **Nunjucks (Templating Engine)**
-  * **Vite (Bundler)**
-* Maintain proper project structure
-* Generate final HTML output using templates
+  * Home
+  * About
+  * Contact
+* 🖼️ Image carousel
+* 📩 Contact form UI
 
 ---
 
-## 🛠️ Tech Stack Used
+## 🛠️ Tech Stack
 
-* **Nunjucks** → For templating and reusable layouts
-* **Vite** → For development and build process
-* **HTML, CSS, JavaScript** → Frontend design
-* **Vercel** → Deployment
+* HTML5
+* CSS3
+* JavaScript
+* Nunjucks (Template Engine)
+* Vite (Build Tool)
 
 ---
 
 ## 📂 Project Structure
 
 ```
-task2/
-│── src/
+mobile_service_shop/
+│
+├── src/
+│   ├── assets/
+│   │   ├── css/
+│   │   └── images/
+│   │
 │   ├── templates/
 │   │   ├── base.njk
 │   │   ├── index.njk
@@ -40,72 +48,92 @@ task2/
 │   │   └── partials/
 │   │       ├── navbar.njk
 │   │       └── footer.njk
-│   ├── assets/
-│   │   ├── css/style.css
-│   │   └── images/
 │
-│── dist/ (generated output)
-│── render.js
-│── package.json
-│── README.md
+├── dist/                # Generated HTML files
+├── render.cjs           # Nunjucks render script
+├── vite.config.js
+├── package.json
+└── README.md
 ```
 
 ---
 
-## ⚙️ How to Run the Project
+## ⚙️ Installation & Setup
 
-### 1️⃣ Install dependencies
+### 1. Clone the repository
+
+```
+git clone https://akshay-kumar12307.github.io/mobile/
+cd mobile-service-shop
+```
+
+### 2. Install dependencies
 
 ```
 npm install
 ```
 
-### 2️⃣ Generate HTML from templates
+---
 
-```
-npm run render
-```
-
-### 3️⃣ Run development server
+## ▶️ Run the Project
 
 ```
 npm run dev
 ```
 
-### 4️⃣ Preview final build
+Then open:
 
 ```
-npm run preview
+http://localhost:5173/dist/index.html
 ```
 
 ---
 
-## 🌐 Live Demo
+## 🏗️ Build for Production
 
-👉[Task 2 live demo](https://mymech-task2.vercel.app/)
-
----
-
-## ✨ Features
-
-* Responsive design for all screen sizes
-* Reusable layout using Nunjucks templates
-* Sticky footer layout
-* Mobile navigation with hamburger menu
-* Image carousel on landing page
-* Clean UI with modern font and color theme
+```
+npm run build
+```
 
 ---
 
+## 🌐 Deployment
+
+### Vercel (Recommended)
+
+* Build Command: `npm run build`
+* Output Directory: `dist`
+
+### GitHub Pages
+
+* Upload contents of `dist` folder
+
+---
 
 ## 📌 Notes
 
-* Task 2 is implemented in a **separate repository** as required
-* Final output is generated inside the `dist/` folder
-* Project follows structured and modular development approach
+* `.njk` files are compiled into `.html` using `render.cjs`
+* Vite does not natively support Nunjucks, so a render step is required
+* Always run the build before deployment
 
 ---
 
 ## 👨‍💻 Author
 
-Swaroop Surya
+Akshay Kumar  
+Email: akshaykumartammisetti@gmail.com
+---
+
+## ⭐ Acknowledgment
+
+This project was created as part of a **web development / cloud computing task** to demonstrate templating and deployment skills.
+
+---
+
+## 📬 Contact
+
+For any queries or collaboration:
+
+📧 Email: [akshaykumartammisetti@gmail.com](mailto:your-email@gmail.com)
+
+---

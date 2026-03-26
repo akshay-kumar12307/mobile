@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <link rel="stylesheet" href="src/assets/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="layout">
+
+  <nav class="navbar">
+  <h2>MobileCare</h2>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+  <ul id="nav-links">
+    <li><a href="/">Home</a></li>
+    <li><a href="/about.html">About</a></li>
+    <li><a href="/contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<script>
+function toggleMenu() {
+  const nav = document.getElementById("nav-links");
+  nav.classList.toggle("active");
+}
+</script>
+
+  <main class="content">
+    
+<section class="hero">
+  <h1>Welcome to MobileCare</h1>
+  <p>Your trusted mobile service partner</p>
+</section>
+
+<section class="services">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card">Screen Replacement</div>
+    <div class="card">Battery Replacement</div>
+    <div class="card">Accessories & Repair</div>
+  </div>
+</section>
+<section class="services">
+  <h2>Our Clients</h2>
+  <div class="cards">
+    <div class="card">Client A</div>
+    <div class="card">Client B</div>
+    <div class="card">Client C</div>
+  </div>
+</section>
+
+<section class="services">
+  <h2>Feedback</h2>
+  <div class="cards">
+    <div class="card">"Great service!"</div>
+    <div class="card">"Quick and reliable."</div>
+    <div class="card">"Highly recommended."</div>
+  </div>
+</section>
+
+<section class="carousel">
+  <img id="slide" src="/assets/images/img1.jpg" />
+</section>
+
+<script>
+const images = [
+  "/assets/images/img1.png",
+  "/assets/images/img1.png",
+  "/assets/images/img1.png"
+];
+
+let i = 0;
+
+setInterval(() => {
+  i = (i + 1) % images.length;
+  document.getElementById("slide").src = images[i];
+}, 3000);
+</script>
+
+
+  </main>
+
+  <footer>
+  <p>© 2026 MobileCare | Bike Services</p>
+</footer>
+
+</body>
+</html>
